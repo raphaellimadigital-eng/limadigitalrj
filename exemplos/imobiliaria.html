@@ -23,6 +23,7 @@
   p { margin: 0; }
   a { color: inherit; }
   img { display: block; max-width: 100%; }
+  picture { display: contents; }
   :focus-visible { outline: 3px solid var(--sol); outline-offset: 3px; }
   .w { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
 
@@ -161,6 +162,7 @@
   <div class="w">
     <span><b>Exemplo</b> criado pela Lima Digital com fotos de drone reais. Imobiliária, anúncio e valores são fictícios.</span>
     <a href="../index.html#exemplos">Voltar para a Lima Digital</a>
+    <a href="https://wa.me/5521982232973?text=Quero%20um%20site%20assim%20para%20minha%20imobili%C3%A1ria" target="_blank" rel="noopener noreferrer">Quero um site assim</a>
   </div>
 </div>
 
@@ -171,7 +173,7 @@
       Horizonte
     </a>
     <div class="nav-links"><a href="#fotos">Fotos</a><a href="#detalhes">Detalhes</a><a href="#localizacao">Localização</a></div>
-    <a class="btn btn-verde" href="#visita">Agendar visita</a>
+    <a class="btn btn-verde" href="#visita">Simular visita</a>
   </div>
 </nav>
 
@@ -179,7 +181,7 @@
 <header class="hero">
   <div class="w">
     <div class="hero-foto">
-      <img src="img/casa-hero.jpg" alt="Casa com telhado colonial e piscina vista de cima por drone" width="1400" height="1283">
+      <picture><source srcset="img/casa-hero-640.webp 640w, img/casa-hero.webp 1400w" sizes="100vw" type="image/webp"><img src="img/casa-hero.jpg" alt="Casa com telhado colonial e piscina vista de cima por drone" width="1400" height="1283"></picture>
       <div class="hero-conteudo">
         <div>
           <span class="selo"><i aria-hidden="true"></i>À venda · Recreio dos Bandeirantes, Rio de Janeiro</span>
@@ -189,7 +191,7 @@
         <div class="preco">
           <small>Valor de venda</small>
           <strong>R$ 1.290.000</strong>
-          <a class="btn btn-sol" href="#visita">Agendar visita</a>
+          <a class="btn btn-sol" href="#visita">Simular visita</a>
         </div>
       </div>
     </div>
@@ -210,11 +212,11 @@
       <p>Fotos feitas com drone mostram o tamanho real do terreno, a área de lazer e o que tem ao redor.</p>
     </div>
     <div class="bento">
-      <figure class="b1"><img src="img/casa-aerea.jpg" alt="Terreno inteiro visto de cima" loading="lazy"><figcaption>Terreno inteiro</figcaption></figure>
-      <figure class="b2"><img src="img/casa-piscina.jpg" alt="Área da piscina com espreguiçadeiras" loading="lazy"><figcaption>Área da piscina</figcaption></figure>
-      <figure class="b3"><img src="img/casa-jardim.jpg" alt="Jardim com coqueiros e área coberta" loading="lazy"><figcaption>Jardim</figcaption></figure>
-      <figure class="b4"><img src="img/casa-telhado.jpg" alt="Telhado colonial em bom estado visto de cima" loading="lazy"><figcaption>Telhado</figcaption></figure>
-      <figure class="b5"><img src="img/casa-hero.jpg" alt="Casa e quintal vistos de cima" loading="lazy" style="object-position: 30% 80%"><figcaption>Quintal</figcaption></figure>
+      <figure class="b1"><picture><source srcset="img/casa-aerea.webp" sizes="(max-width: 700px) 100vw, 50vw" type="image/webp"><img src="img/casa-aerea.jpg" alt="Terreno inteiro visto de cima" loading="lazy" width="700" height="1239"></picture><figcaption>Terreno inteiro</figcaption></figure>
+      <figure class="b2"><picture><source srcset="img/casa-piscina-640.webp 640w, img/casa-piscina.webp 1000w" sizes="(max-width: 700px) 100vw, 50vw" type="image/webp"><img src="img/casa-piscina.jpg" alt="Área da piscina com espreguiçadeiras" loading="lazy" width="1000" height="750"></picture><figcaption>Área da piscina</figcaption></figure>
+      <figure class="b3"><picture><source srcset="img/casa-jardim.webp" sizes="(max-width: 700px) 100vw, 50vw" type="image/webp"><img src="img/casa-jardim.jpg" alt="Jardim com coqueiros e área coberta" loading="lazy" width="800" height="800"></picture><figcaption>Jardim</figcaption></figure>
+      <figure class="b4"><picture><source srcset="img/casa-telhado.webp" sizes="(max-width: 700px) 100vw, 50vw" type="image/webp"><img src="img/casa-telhado.jpg" alt="Telhado colonial em bom estado visto de cima" loading="lazy" width="800" height="1000"></picture><figcaption>Telhado</figcaption></figure>
+      <figure class="b5"><picture><source srcset="img/casa-hero-640.webp 640w, img/casa-hero.webp 1400w" sizes="100vw" type="image/webp"><img src="img/casa-hero.jpg" alt="Casa e quintal vistos de cima" loading="lazy" style="object-position: 30% 80%" width="1400" height="1283"></picture><figcaption>Quintal</figcaption></figure>
     </div>
   </div>
 </section>
@@ -241,14 +243,14 @@
     </div>
 
     <div class="aereo">
-      <img src="img/casa-telhado.jpg" alt="Telhado da casa visto de cima por drone" loading="lazy">
+      <picture><source srcset="img/casa-telhado.webp" sizes="(max-width: 700px) 100vw, 50vw" type="image/webp"><img src="img/casa-telhado.jpg" alt="Telhado da casa visto de cima por drone" loading="lazy" width="800" height="1000"></picture>
       <div class="aereo-texto">
         <h2>Inspecionada de cima</h2>
         <p>Antes do anúncio, o telhado e o terreno foram registrados com drone. Você vê o estado real da casa, sem surpresas na visita.</p>
         <ul>
           <li>Telhado registrado em detalhe, de cima</li>
           <li>Muros e limites do terreno bem definidos</li>
-          <li>Vídeo aéreo completo enviado no WhatsApp</li>
+          <li>Vídeo aéreo completo como recurso possível para anúncios reais</li>
         </ul>
       </div>
     </div>
@@ -257,7 +259,7 @@
 
 <section id="localizacao">
   <div class="w">
-    <div class="titulo"><h2>Perto do que importa</h2><p>Endereço completo enviado após o agendamento da visita.</p></div>
+    <div class="titulo"><h2>Perto do que importa</h2><p>Mapa e distâncias ilustrativos deste anúncio fictício.</p></div>
     <div class="local">
       <div class="mapa" role="img" aria-label="Mapa ilustrativo do bairro">
         <svg viewBox="0 0 600 380" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
@@ -282,19 +284,17 @@
 <div class="w">
   <section class="visita" id="visita">
     <div>
-      <h2>Agende sua visita</h2>
-      <p>Escolha o melhor dia. O corretor confirma pelo WhatsApp e envia o vídeo aéreo completo.</p>
+      <h2>Simule uma visita</h2>
+      <p>Escolha um dia e período para conhecer a experiência. Este modelo não agenda visitas nem envia mensagens.</p>
       <div class="corretor"><span class="avatar" aria-hidden="true">MC</span><div><b>Marina Costa</b><small>Corretora · Horizonte Imóveis</small></div></div>
     </div>
-    <form onsubmit="event.preventDefault(); this.querySelector('.nota').textContent = 'Formulário de demonstração: nada foi enviado.';">
-      <label>Nome<input type="text" autocomplete="name"></label>
-      <label>WhatsApp<input type="tel" autocomplete="tel"></label>
+    <form onsubmit="event.preventDefault(); this.querySelector('.nota').textContent = 'Simulação concluída: nenhuma visita foi agendada.';">
       <div class="linha2">
         <label>Dia<select><option>Sábado</option><option>Domingo</option><option>Dia de semana</option></select></label>
         <label>Período<select><option>Manhã</option><option>Tarde</option></select></label>
       </div>
-      <button class="btn btn-verde" type="submit">Quero visitar</button>
-      <p class="nota" aria-live="polite">Formulário de demonstração.</p>
+      <button class="btn btn-verde" type="submit">Simular visita</button>
+      <p class="nota" aria-live="polite">Simulação: nenhuma visita será agendada.</p>
     </form>
   </section>
 </div>
@@ -305,9 +305,10 @@
 </footer>
 
 <div class="barra-celular">
-  <a class="btn btn-verde" href="#visita">Agendar visita</a>
+  <a class="btn btn-verde" href="#visita">Simular visita</a>
   <a class="btn btn-claro" href="#fotos" style="border: 1px solid var(--linha)">Ver fotos</a>
 </div>
 
+<script defer src="../js/medicao.js"></script>
 </body>
 </html>

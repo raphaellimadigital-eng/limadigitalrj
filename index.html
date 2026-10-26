@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta name="theme-color" content="#0F0F10">
+<meta name="theme-color" content="#000000">
 <script>
   /* Aplica o tema escolhido antes de desenhar a página (evita piscar) */
   try { if (localStorage.getItem('ld-tema') === 'claro') document.documentElement.setAttribute('data-tema', 'claro'); } catch (e) {}
@@ -29,7 +29,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600;700&display=swap">
 <!-- Fontes dos títulos das miniaturas dos exemplos: carrega só as letras usadas nesses dois títulos -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Unbounded:wght@800&text=Casa%20com%20piscina%20perto%20da%20praiaUm%20fim%20de%20semana%20para%20recome%C3%A7ar&display=swap">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=20261026-6">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -86,13 +86,6 @@
       <img class="marca-ld" src="img/logo-ld-96.png" alt="" width="64" height="34">
       <span class="marca-nome">Lima Digital</span>
     </a>
-    <button class="tema-btn" type="button" aria-label="Ativar tema claro">
-      <svg class="sol" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
-      <svg class="lua" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
-    </button>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
-    </button>
     <nav id="menu" class="menu" aria-label="Principal">
       <a href="#servicos">Serviços</a>
       <a href="#exemplos">Exemplos</a>
@@ -101,6 +94,13 @@
       <a href="#contato">Contato</a>
       <a class="btn btn-laranja btn-p" href="https://wa.me/5521982232973?text=Ol%C3%A1%2C%20Lima%20Digital!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento</a>
     </nav>
+    <button class="tema-btn" type="button" aria-label="Ativar tema claro">
+      <svg class="sol" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+      <svg class="lua" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+    </button>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+    </button>
   </div>
 </header>
 
@@ -141,7 +141,7 @@
       <article class="serv serv-destaque">
         <h3>Sites e landing pages</h3>
         <p>Site institucional ou página única de venda, bonito no celular, com botão de WhatsApp e domínio .com.br no seu nome. Manutenção mensal opcional: hospedagem, ajustes e atualizações.</p>
-        <a class="link" href="https://wa.me/5521982232973?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20site." target="_blank" rel="noopener">Quero um site</a>
+        <a class="link" href="https://wa.me/5521982232973?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20site." target="_blank" rel="noopener">Pedir orçamento de site</a>
       </article>
       <article class="serv">
         <h3>Gestão de Instagram</h3>
@@ -181,22 +181,22 @@
   <div class="largura">
     <div class="cabeca">
       <h2 id="t-exemplos">Veja como pode ficar o seu site</h2>
-      <p>Duas landing pages de demonstração, criadas pela Lima Digital para empresas fictícias. Abra, navegue e imagine com a sua marca.</p>
+      <p>Quatro sites modelo de demonstração, criados pela Lima Digital para negócios fictícios. Abra, navegue e imagine com a sua marca.</p>
     </div>
     <div class="exemplos">
       <a class="exemplo" href="exemplos/imobiliaria.html">
         <div class="janela janela-imob" aria-hidden="true">
           <div class="janela-barra"><i></i><i></i><i></i></div>
           <div class="mini-foto mini-imob">
-            <picture><source srcset="exemplos/img/casa-thumb.webp" type="image/webp"><img src="exemplos/img/casa-thumb.jpg" alt="" loading="lazy" width="900" height="825"></picture>
+            <picture><source srcset="exemplos/img/casa-thumb-700.webp 700w, exemplos/img/casa-thumb.webp 900w" sizes="(max-width: 700px) calc(100vw - 48px), 50vw" type="image/webp"><img src="exemplos/img/casa-thumb.jpg" alt="" loading="lazy" width="900" height="825"></picture>
             <span class="mini-marca">Horizonte · Recreio, RJ</span>
             <span class="mini-titulo">Casa com piscina perto da praia</span>
-            <span class="mini-botao">Agendar visita</span>
+            <span class="mini-botao">Simular visita</span>
           </div>
         </div>
         <div class="exemplo-info">
           <h3>Imobiliária</h3>
-          <p>Página de venda de um imóvel com fotos de drone, mosaico de fotos, localização e agendamento de visita.</p>
+          <p>Modelo demonstrativo de imobiliária com fotos de drone, mosaico de fotos, localização e simulação de visita.</p>
           <span class="link">Abrir exemplo</span>
         </div>
       </a>
@@ -204,15 +204,47 @@
         <div class="janela janela-conf" aria-hidden="true">
           <div class="janela-barra"><i></i><i></i><i></i></div>
           <div class="mini-foto mini-conf">
-            <picture><source srcset="exemplos/img/culto-thumb.webp" type="image/webp"><img src="exemplos/img/culto-thumb.jpg" alt="" loading="lazy" width="1000" height="666"></picture>
+            <picture><source srcset="exemplos/img/culto-thumb-700.webp 700w, exemplos/img/culto-thumb.webp 1000w" sizes="(max-width: 700px) calc(100vw - 48px), 50vw" type="image/webp"><img src="exemplos/img/culto-thumb.jpg" alt="" loading="lazy" width="1000" height="666"></picture>
             <span class="mini-marca">Renovo · 13 a 15 de março</span>
             <span class="mini-titulo">Um fim de semana para recomeçar</span>
-            <span class="mini-botao">Fazer inscrição</span>
+            <span class="mini-botao">Simular inscrição</span>
           </div>
         </div>
         <div class="exemplo-info">
           <h3>Retiro de igreja</h3>
-          <p>Página de evento com programação por dia, fotos do lugar, informações e inscrição, pronta para divulgar no Instagram.</p>
+          <p>Modelo demonstrativo de retiro com programação por dia, fotos do lugar, informações e simulação de inscrição.</p>
+          <span class="link">Abrir exemplo</span>
+        </div>
+      </a>
+      <a class="exemplo" href="exemplos/academia.html">
+        <div class="janela janela-acad" aria-hidden="true">
+          <div class="janela-barra"><i></i><i></i><i></i></div>
+          <div class="mini-foto mini-acad">
+            <img src="exemplos/img/academia-thumb.webp" alt="" loading="lazy" width="900" height="600">
+            <span class="mini-marca">PULSO · Estúdio de treino</span>
+            <span class="mini-titulo">Treine no seu ritmo</span>
+            <span class="mini-botao">Aula experimental</span>
+          </div>
+        </div>
+        <div class="exemplo-info">
+          <h3>Academia</h3>
+          <p>Modelo demonstrativo de estúdio com modalidades, horários ilustrativos e simulação de aula experimental.</p>
+          <span class="link">Abrir exemplo</span>
+        </div>
+      </a>
+      <a class="exemplo" href="exemplos/cafeteria.html">
+        <div class="janela janela-cafe" aria-hidden="true">
+          <div class="janela-barra"><i></i><i></i><i></i></div>
+          <div class="mini-foto mini-cafe">
+            <img src="exemplos/img/cafe-thumb.webp" alt="" loading="lazy" width="900" height="507">
+            <span class="mini-marca">Casa Amora · Café e confeitaria</span>
+            <span class="mini-titulo">Um doce motivo para fazer uma pausa</span>
+            <span class="mini-botao">Ver cardápio</span>
+          </div>
+        </div>
+        <div class="exemplo-info">
+          <h3>Confeitaria e cafeteria</h3>
+          <p>Modelo demonstrativo com cardápio, fotos, horários ilustrativos e simulação de encomenda.</p>
           <span class="link">Abrir exemplo</span>
         </div>
       </a>
@@ -317,7 +349,7 @@
   <div class="largura contato-in">
     <div class="contato-texto">
       <h2 id="t-contato">Vamos conversar sobre o seu projeto</h2>
-      <p>Resposta mais rápida pelo WhatsApp. Se preferir, deixe sua mensagem no formulário.</p>
+      <p>Resposta mais rápida pelo WhatsApp. Se preferir, deixe sua mensagem no formulário. Ao abrir o WhatsApp, confira e envie a mensagem no aplicativo.</p>
       <ul class="canais">
         <li><a href="https://wa.me/5521982232973?text=Ol%C3%A1%2C%20Lima%20Digital!" target="_blank" rel="noopener"><b>WhatsApp</b> (21) 98223-2973</a></li>
         <li><a href="mailto:raphaellima.digital@gmail.com"><b>E-mail</b> raphaellima.digital@gmail.com</a></li>
@@ -328,9 +360,9 @@
     </div>
     <form class="form" name="contato" method="POST" action="/obrigado.html" data-netlify="true" netlify-honeypot="bot-field">
       <input type="hidden" name="form-name" value="contato">
-      <p class="escondido"><label>Não preencha: <input name="bot-field"></label></p>
+      <p class="escondido" aria-hidden="true"><label>Não preencha: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
       <div class="campo"><label for="f-nome">Nome</label><input id="f-nome" name="nome" type="text" autocomplete="name" required></div>
-      <div class="campo"><label for="f-whats">WhatsApp</label><input id="f-whats" name="whatsapp" type="tel" autocomplete="tel" placeholder="(21) 9 0000-0000" required></div>
+      <div class="campo"><label for="f-whats">WhatsApp</label><input id="f-whats" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="(21) 9 0000-0000" aria-describedby="f-whats-ajuda" required><small id="f-whats-ajuda">Inclua o DDD; para outro país, comece com + e o código.</small></div>
       <div class="campo"><label for="f-servico">Serviço</label>
         <select id="f-servico" name="servico">
           <option>Site ou landing page</option>
@@ -344,6 +376,7 @@
         </select>
       </div>
       <div class="campo"><label for="f-msg">Mensagem</label><textarea id="f-msg" name="mensagem" rows="4" placeholder="Conte um pouco do seu negócio ou evento"></textarea></div>
+      <p class="form-privacidade">Usaremos os dados deste formulário para responder ao seu pedido. O formulário está configurado para envio pelo Netlify Forms. <a class="link" href="privacidade.html">Saiba como tratamos seus dados</a>.</p>
       <button class="btn btn-laranja" type="submit">Enviar mensagem</button>
     </form>
   </div>
@@ -367,6 +400,7 @@
       <a href="#clientes">Clientes</a>
       <a href="#trabalhos">Trabalhos com drone</a>
       <a href="#duvidas">Perguntas frequentes</a>
+      <a href="privacidade.html">Privacidade</a>
     </nav>
     <div class="rodape-col">
       <h2>Contato</h2>
@@ -394,6 +428,8 @@
     var aberto = menu.classList.toggle('aberto');
     btn.setAttribute('aria-expanded', aberto);
     btn.setAttribute('aria-label', aberto ? 'Fechar menu' : 'Abrir menu');
+    if (aberto) menu.querySelector('a').focus();
+    else btn.focus();
   });
   var temaBtn = document.querySelector('.tema-btn');
   var corTopo = document.querySelector('meta[name="theme-color"]');
@@ -401,7 +437,7 @@
     if (claro) document.documentElement.setAttribute('data-tema', 'claro');
     else document.documentElement.removeAttribute('data-tema');
     temaBtn.setAttribute('aria-label', claro ? 'Ativar tema escuro' : 'Ativar tema claro');
-    corTopo.setAttribute('content', claro ? '#F6F4EF' : '#0F0F10');
+    corTopo.setAttribute('content', claro ? '#F6F4EF' : '#000000');
   }
   aplicarTema(document.documentElement.getAttribute('data-tema') === 'claro');
   temaBtn.addEventListener('click', function () {
@@ -421,10 +457,31 @@
     a.addEventListener('click', function () { fecharMenu(false); });
   });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') fecharMenu(true); });
-  document.addEventListener('click', function (e) { if (!menu.contains(e.target) && !btn.contains(e.target)) fecharMenu(false); });
-</script>
+  document.addEventListener('click', function (e) { if (!menu.contains(e.target) && !btn.contains(e.target)) fecharMenu(menu.contains(document.activeElement)); });
+  window.addEventListener('resize', function () { if (window.innerWidth > 1080) fecharMenu(false); });
 
-<!-- Estatísticas de visitas (Cloudflare Web Analytics, grátis e sem cookies).
+  var formulario = document.querySelector('.form');
+  var whatsapp = document.getElementById('f-whats');
+  function validarWhatsApp() {
+    var valor = whatsapp.value.trim();
+    var digitos = valor.replace(/\D/g, '');
+    var valido = !valor || (/^\+?[\d\s().-]+$/.test(valor) && digitos.length >= 10 && digitos.length <= 15);
+    whatsapp.setCustomValidity(valido ? '' : 'Informe um WhatsApp com DDD, usando de 10 a 15 dígitos.');
+    return valido;
+  }
+  whatsapp.addEventListener('input', function () { whatsapp.setCustomValidity(''); });
+  whatsapp.addEventListener('blur', validarWhatsApp);
+  formulario.addEventListener('submit', function (e) {
+    if (!validarWhatsApp()) {
+      e.preventDefault();
+      whatsapp.reportValidity();
+    }
+  });
+</script>
+<script defer src="js/medicao.js"></script>
+
+<!-- Estatísticas externas de visitas (Cloudflare Web Analytics, sem cookies).
+     Os eventos locais de js/medicao.js não são enviados ao Cloudflare por este trecho.
      Para ligar: crie a conta em dash.cloudflare.com > Web Analytics > Add a site > limadigitalrj.com.br,
      copie o token que aparecer e cole no lugar de SEU_TOKEN. Depois apague as marcas de comentário.
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "SEU_TOKEN"}'></script>

@@ -25,15 +25,15 @@ Não tem build: o Netlify publica os arquivos como estão. Fluxo: **editar → c
 
 | Variável | Valor | Uso |
 |---|---|---|
-| `--preto` | #0F0F10 | fundo |
-| `--grafite` | #19191B | fundo de seções alternadas e cartões |
+| `--preto` | #181A1B | fundo do tema escuro |
+| `--grafite` | #222426 | superfícies do tema escuro |
 | `--laranja` | #FE6A00 | cor da marca, botões e destaques |
 | `--gelo` | #F3F1EC | texto principal |
 | `--texto-2` | #CFCDC8 | texto de apoio |
 | `--cinza` | #A3A3A8 | legendas |
 | `--raio-p` / `--raio` / `--raio-g` | 4 / 6 / 10 px | cantos arredondados |
 
-**Tema claro:** as cores ligadas ao tema são `--cor-fundo`, `--cor-superficie`, `--cor-texto` e `--cor-link`, além dos tons de texto e de borda. O bloco `:root[data-tema="claro"]`, no começo do `style.css`, troca só esses valores. Uma cor nova que precise mudar com o tema deve virar variável nos dois blocos. Texto sobre o laranja usa sempre `--tinta` (escuro).
+**Tema claro (padrão):** as cores ligadas ao tema são `--cor-fundo`, `--cor-superficie`, `--cor-texto` e `--cor-link`, além dos tons de texto e de borda. O bloco `:root[data-tema="claro"]`, no começo do `style.css`, define a aparência inicial; o botão permite voltar ao tema escuro e salva a escolha no navegador. Uma cor nova que precise mudar com o tema deve virar variável nos dois blocos. Texto sobre o laranja usa sempre `--tinta` (escuro).
 
 Fontes: **Barlow Condensed** (títulos) e **Barlow** (texto), pelo Google Fonts.
 
@@ -58,4 +58,4 @@ Veja `pendencias.md`. As duas linhas já estão prontas no `index.html`, só que
 
 - **Feche e abra de novo os arquivos no editor antes de fazer o commit.** Já aconteceu de o editor salvar por cima uma versão antiga.
 - Toda foto nova precisa de texto `alt` (acessibilidade e Google).
-- Ao mudar o site, atualize a data em `sitemap.xml` (`<lastmod>`).
+- Na publicação, atualize a data em `sitemap.xml` (`<lastmod>`) para as páginas efetivamente alteradas.

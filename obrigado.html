@@ -3,18 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mensagem enviada | Lima Digital</title>
+<title>Retorno do formulário | Lima Digital</title>
 <meta name="robots" content="noindex">
+<script>
+  try { if (localStorage.getItem('ld-tema') === 'claro') document.documentElement.setAttribute('data-tema', 'claro'); } catch (e) {}
+</script>
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=20261026-6">
 <style>
   .ok { min-height: calc(100vh - 73px); display: flex; align-items: center; padding: 56px 0 72px; }
   .ok-in { max-width: 920px; margin: 0 auto; padding: 0 24px; width: 100%; }
-  .ok-cartao { position: relative; background: var(--grafite); border: 1px solid var(--linha); border-radius: var(--raio-g); padding: 56px 56px 48px; overflow: hidden; }
+  .ok-cartao { position: relative; background: var(--cor-superficie); border: 1px solid var(--linha); border-radius: var(--raio-g); padding: 56px 56px 48px; overflow: hidden; }
   .ok-cartao::before { content: ""; position: absolute; inset: 0; background: radial-gradient(600px 260px at 12% 0%, rgba(254,106,0,0.16), transparent 70%); pointer-events: none; }
   .ok-cartao > * { position: relative; }
   .ok-topo { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
@@ -25,7 +28,7 @@
   .ok-rec i { width: 9px; height: 9px; border-radius: 50%; background: var(--laranja); }
   .ok h1 { margin-top: 28px; font-size: clamp(46px, 7.4vw, 88px); text-transform: uppercase; line-height: 0.9; }
   .ok h1 span { color: var(--laranja); }
-  .ok-sub { margin-top: 20px; font-size: 20px; color: #CFCDC8; max-width: 34em; }
+  .ok-sub { margin-top: 20px; font-size: 20px; color: var(--texto-2); max-width: 34em; }
   .ok-passos { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
   .ok-passos li { border-top: 2px solid var(--linha); padding-top: 16px; display: flex; flex-direction: column; gap: 4px; }
   .ok-passos li:first-child { border-top-color: var(--laranja); }
@@ -63,13 +66,13 @@
 
       <div class="ok-topo">
         <div class="ok-check" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </div>
-        <span class="ok-rec"><i aria-hidden="true"></i>Mensagem recebida</span>
+        <span class="ok-rec"><i aria-hidden="true"></i>Página de retorno</span>
       </div>
 
-      <h1>Valeu pelo <span>contato!</span></h1>
-      <p class="ok-sub">Sua mensagem chegou certinho. A Lima Digital vai te chamar no WhatsApp que você informou em até 1 dia útil.</p>
+      <h1>Obrigado pelo <span>contato!</span></h1>
+      <p class="ok-sub">Se o formulário foi processado, a Lima Digital responderá pelo WhatsApp informado. Para confirmar o recebimento, fale conosco diretamente.</p>
 
       <ol class="ok-passos" aria-label="O que acontece agora">
         <li><b>Passo 1</b><strong>Leitura</strong><span>Entendo o seu negócio ou evento.</span></li>
@@ -78,12 +81,13 @@
       </ol>
 
       <div class="ok-botoes">
-        <a class="btn btn-laranja" href="https://wa.me/5521982232973?text=Ol%C3%A1%2C%20Lima%20Digital!%20Acabei%20de%20enviar%20uma%20mensagem%20pelo%20site." target="_blank" rel="noopener">Adiantar pelo WhatsApp</a>
+        <a class="btn btn-laranja" href="https://wa.me/5521982232973?text=Ol%C3%A1%2C%20Lima%20Digital!%20Quero%20confirmar%20um%20contato%20feito%20pelo%20site." target="_blank" rel="noopener">Confirmar pelo WhatsApp</a>
         <a class="btn btn-contorno" href="index.html#exemplos">Ver exemplos de sites</a>
       </div>
       <p class="ok-extra">Enquanto isso, acompanhe os trabalhos no Instagram: <a class="link" href="https://www.instagram.com/ld_limadigital/" target="_blank" rel="noopener">@ld_limadigital</a></p>
     </div>
   </div>
 </main>
+<script defer src="js/medicao.js"></script>
 </body>
 </html>

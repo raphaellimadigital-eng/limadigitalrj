@@ -1,6 +1,14 @@
 # Pendências
 
-Atualizado em 19/10/2026. Marque `[x]` quando concluir.
+Atualizado em 26/10/2026. Marque `[x]` quando concluir.
+
+## Revisão local de 26/10/2026
+
+- [x] Quatro modelos integrados à inicial e conferidos em celular, tablet e desktop, sem rolagem horizontal.
+- [x] Tema claro inicial, tema escuro opcional, miniaturas otimizadas e checagem local de links, âncoras e recursos.
+- [ ] Conferir recebimento real do formulário e notificação no painel Netlify com acesso autenticado.
+- [ ] Ativar e verificar métricas externas após acesso à conta e definição do destino; os eventos locais atuais não são persistidos.
+- [ ] Autorizar publicação e conferir as rotas no domínio após o deploy. Atualizar `<lastmod>` no momento da publicação.
 
 ## Alta prioridade: colocar o site no ar com o domínio
 

@@ -23,6 +23,7 @@
   p { margin: 0; }
   a { color: inherit; }
   img { display: block; max-width: 100%; }
+  picture { display: contents; }
   :focus-visible { outline: 3px solid var(--ouro); outline-offset: 3px; }
   .w { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
 
@@ -160,6 +161,7 @@
   <div class="w">
     <span><b>Exemplo</b> criado pela Lima Digital. O Retiro Renovo é um evento fictício.</span>
     <a href="../index.html#exemplos">Voltar para a Lima Digital</a>
+    <a href="https://wa.me/5521982232973?text=Quero%20um%20site%20assim%20para%20um%20retiro" target="_blank" rel="noopener noreferrer">Quero um site assim</a>
   </div>
 </div>
 
@@ -170,7 +172,7 @@
       Renovo
     </a>
     <div class="nav-links"><a href="#programacao">Programação</a><a href="#informacoes">Informações</a><a href="#inscricao">Inscrição</a></div>
-    <a class="btn btn-roxo" href="#inscricao">Fazer inscrição</a>
+    <a class="btn btn-roxo" href="#inscricao">Simular inscrição</a>
   </div>
 </nav>
 
@@ -178,17 +180,17 @@
 <header class="hero">
   <div class="w">
     <div class="hero-foto">
-      <img src="img/culto-hero.jpg" alt="Pessoas de mãos levantadas durante o louvor, com luzes azuis no palco" width="1600" height="1066">
+      <picture><source srcset="img/culto-hero-640.webp 640w, img/culto-hero.webp 1600w" sizes="100vw" type="image/webp"><img src="img/culto-hero.jpg" alt="Pessoas de mãos levantadas durante o louvor, com luzes azuis no palco" width="1600" height="1066"></picture>
       <div class="hero-conteudo">
         <div>
           <span class="selo"><i aria-hidden="true"></i>Retiro de jovens e famílias · 13 a 15 de março</span>
           <h1>Um fim de semana para recomeçar</h1>
-          <p>Três dias à beira-mar com louvor, palavra, oficinas e comunhão. Vagas limitadas pelo espaço do alojamento.</p>
+          <p>Três dias à beira-mar com louvor, palavra, oficinas e comunhão neste evento demonstrativo.</p>
         </div>
         <div class="vaga">
           <small>Inscrição</small>
           <strong>Gratuita</strong>
-          <a class="btn btn-ouro" href="#inscricao">Garantir minha vaga</a>
+          <a class="btn btn-ouro" href="#inscricao">Simular inscrição</a>
         </div>
       </div>
     </div>
@@ -204,11 +206,11 @@
 
 <section id="programacao">
   <div class="w">
-    <div class="titulo"><h2>Programação</h2><p>A programação final é publicada uma semana antes no Instagram da igreja.</p></div>
+    <div class="titulo"><h2>Programação</h2><p>Programação ilustrativa para mostrar como o evento pode ser apresentado.</p></div>
     <div class="abas" role="tablist" aria-label="Dias do retiro">
       <button class="aba" role="tab" aria-selected="true" aria-controls="dia1" id="t1">Sexta, 13</button>
-      <button class="aba" role="tab" aria-selected="false" aria-controls="dia2" id="t2">Sábado, 14</button>
-      <button class="aba" role="tab" aria-selected="false" aria-controls="dia3" id="t3">Domingo, 15</button>
+      <button class="aba" role="tab" aria-selected="false" aria-controls="dia2" id="t2" tabindex="-1">Sábado, 14</button>
+      <button class="aba" role="tab" aria-selected="false" aria-controls="dia3" id="t3" tabindex="-1">Domingo, 15</button>
     </div>
     <div class="dia" id="dia1" role="tabpanel" aria-labelledby="t1">
       <div class="momento"><time>17h</time><h3>Chegada e credenciamento</h3><p>Retire sua pulseira e a chave do quarto.</p></div>
@@ -232,9 +234,9 @@
   <div class="w">
     <div class="titulo"><h2>Noites de louvor</h2><p>Cultos à noite, oração no altar e roda de violão depois. Tudo registrado pela equipe de foto.</p></div>
     <div class="bento louvor">
-      <figure class="alta"><img src="img/culto-maos.jpg" alt="Jovem de costas com as mãos levantadas diante do palco iluminado" loading="lazy"><figcaption>Culto de abertura</figcaption></figure>
-      <figure class="alta"><img src="img/culto-altar.jpg" alt="Pessoas ajoelhadas com as mãos estendidas perto do palco, sob luz vermelha" loading="lazy"><figcaption>Momento no altar</figcaption></figure>
-      <figure class="larga"><img src="img/culto-violao.jpg" alt="Grupo reunido à noite em um quiosque com luzes, tocando violão" loading="lazy"><figcaption>Depois do culto</figcaption></figure>
+      <figure class="alta"><picture><source srcset="img/culto-maos.webp" sizes="(max-width: 700px) 100vw, 50vw" type="image/webp"><img src="img/culto-maos.jpg" alt="Jovem de costas com as mãos levantadas diante do palco iluminado" loading="lazy" width="900" height="1350"></picture><figcaption>Culto de abertura</figcaption></figure>
+      <figure class="alta"><picture><source srcset="img/culto-altar.webp" sizes="(max-width: 700px) 100vw, 50vw" type="image/webp"><img src="img/culto-altar.jpg" alt="Pessoas ajoelhadas com as mãos estendidas perto do palco, sob luz vermelha" loading="lazy" width="900" height="1350"></picture><figcaption>Momento no altar</figcaption></figure>
+      <figure class="larga"><picture><source srcset="img/culto-violao-640.webp 640w, img/culto-violao.webp 1400w" sizes="(max-width: 700px) 100vw, 50vw" type="image/webp"><img src="img/culto-violao.jpg" alt="Grupo reunido à noite em um quiosque com luzes, tocando violão" loading="lazy" width="1400" height="933"></picture><figcaption>Depois do culto</figcaption></figure>
       <div class="texto-bento texto-louvor larga"><h3>Três cultos, uma ceia</h3><p>Sexta e sábado à noite, encerramento no domingo de manhã com santa ceia.</p></div>
     </div>
   </div>
@@ -244,10 +246,10 @@
   <div class="w">
     <div class="titulo"><h2>O lugar</h2><p>Pé na areia, mar aberto e muito céu. As fotos são do drone da Lima Digital.</p></div>
     <div class="bento">
-      <figure class="c1"><img src="img/retiro-mar.jpg" alt="Mar com ondas quebrando no costão, visto de cima" loading="lazy"><figcaption>Mar aberto</figcaption></figure>
-      <figure class="c2"><img src="img/retiro-ceu.jpg" alt="Céu e horizonte sobre a cidade litorânea" loading="lazy"><figcaption>Fim de tarde</figcaption></figure>
-      <figure><img src="img/retiro-praia.jpg" alt="Praia com pessoas na água rasa" loading="lazy"><figcaption>Praia</figcaption></figure>
-      <div class="texto-bento"><h3>Fotos de você</h3><p>Cobertura com câmera e drone. As fotos saem no Instagram da igreja.</p></div>
+      <figure class="c1"><picture><source srcset="img/retiro-mar.webp" sizes="(max-width: 700px) 100vw, 50vw" type="image/webp"><img src="img/retiro-mar.jpg" alt="Mar com ondas quebrando no costão, visto de cima" loading="lazy" width="800" height="569"></picture><figcaption>Mar aberto</figcaption></figure>
+      <figure class="c2"><picture><source srcset="img/retiro-ceu-640.webp 640w, img/retiro-ceu.webp 1000w" sizes="(max-width: 700px) 100vw, 50vw" type="image/webp"><img src="img/retiro-ceu.jpg" alt="Céu e horizonte sobre a cidade litorânea" loading="lazy" width="1000" height="382"></picture><figcaption>Fim de tarde</figcaption></figure>
+      <figure><picture><source srcset="img/retiro-praia.webp" sizes="(max-width: 700px) 100vw, 50vw" type="image/webp"><img src="img/retiro-praia.jpg" alt="Praia com pessoas na água rasa" loading="lazy" width="800" height="434"></picture><figcaption>Praia</figcaption></figure>
+      <div class="texto-bento"><h3>Fotos do encontro</h3><p>Exemplo de como mostrar cobertura com câmera e drone em um evento real.</p></div>
     </div>
   </div>
 </section>
@@ -266,22 +268,15 @@
 <section id="inscricao">
   <div class="w inscricao">
     <div>
-      <h2>Garanta sua vaga</h2>
-      <p>A inscrição leva um minuto. A confirmação chega no seu WhatsApp.</p>
-      <ol class="passos">
-        <li><span>1</span>Preencha seus dados</li>
-        <li><span>2</span>Receba a confirmação no WhatsApp</li>
-        <li><span>3</span>Apresente o nome na chegada</li>
-      </ol>
+      <h2>Simule sua inscrição</h2>
+      <p>Experimente o formulário demonstrativo. Nenhuma inscrição será feita ou enviada.</p>
     </div>
-    <form onsubmit="event.preventDefault(); this.querySelector('.nota').textContent = 'Formulário de demonstração: nenhuma inscrição foi feita.';">
-      <label>Nome completo<input type="text" autocomplete="name"></label>
-      <label>WhatsApp<input type="tel" autocomplete="tel"></label>
+    <form onsubmit="event.preventDefault(); this.querySelector('.nota').textContent = 'Simulação concluída: nenhuma inscrição foi feita.';">
       <label>Quantas pessoas vêm com você?
         <select><option>Só eu</option><option>2 pessoas</option><option>3 pessoas</option><option>4 ou mais</option></select>
       </label>
-      <button class="btn btn-roxo" type="submit">Confirmar inscrição</button>
-      <p class="nota" aria-live="polite">Formulário de demonstração.</p>
+      <button class="btn btn-roxo" type="submit">Simular inscrição</button>
+      <p class="nota" aria-live="polite">Simulação: nenhuma inscrição será feita.</p>
     </form>
   </div>
 </section>
@@ -292,21 +287,35 @@
 </footer>
 
 <div class="barra-celular">
-  <a class="btn btn-roxo" href="#inscricao">Fazer inscrição</a>
+  <a class="btn btn-roxo" href="#inscricao">Simular inscrição</a>
   <a class="btn btn-claro" href="#programacao">Programação</a>
 </div>
 
 <script>
   var abas = document.querySelectorAll('.aba');
-  abas.forEach(function (aba) {
-    aba.addEventListener('click', function () {
-      abas.forEach(function (a) {
-        var ativo = a === aba;
-        a.setAttribute('aria-selected', ativo);
-        document.getElementById(a.getAttribute('aria-controls')).hidden = !ativo;
-      });
+  function ativarAba(aba) {
+    abas.forEach(function (a) {
+      var ativo = a === aba;
+      a.setAttribute('aria-selected', String(ativo));
+      a.tabIndex = ativo ? 0 : -1;
+      document.getElementById(a.getAttribute('aria-controls')).hidden = !ativo;
+    });
+  }
+  abas.forEach(function (aba, indice) {
+    aba.addEventListener('click', function () { ativarAba(aba); });
+    aba.addEventListener('keydown', function (event) {
+      var destino = indice;
+      if (event.key === 'ArrowRight') destino = (indice + 1) % abas.length;
+      else if (event.key === 'ArrowLeft') destino = (indice - 1 + abas.length) % abas.length;
+      else if (event.key === 'Home') destino = 0;
+      else if (event.key === 'End') destino = abas.length - 1;
+      else return;
+      event.preventDefault();
+      ativarAba(abas[destino]);
+      abas[destino].focus();
     });
   });
 </script>
+<script defer src="../js/medicao.js"></script>
 </body>
 </html>
