@@ -49,6 +49,7 @@
     else if (cartao) origem = 'servico';
     else if (link.closest('.menu')) origem = 'menu';
     else if (link.closest('.hero')) origem = 'hero';
+    else if (link.closest('.raiox-painel')) origem = 'raio_x';
     else if (link.closest('.galeria-cta')) origem = 'galeria';
     else if (link.closest('.canais')) origem = 'contato';
     else if (link.closest('.demo, .aviso')) origem = 'modelo';

@@ -10,6 +10,12 @@ Atualizado em 26/10/2026. Marque `[x]` quando concluir.
 - [ ] Ativar e verificar métricas externas após acesso à conta e definição do destino; os eventos locais atuais não são persistidos.
 - [ ] Autorizar publicação e conferir as rotas no domínio após o deploy. Atualizar `<lastmod>` no momento da publicação.
 
+## Visor pilotável e raio-x (08/11/2026)
+
+- [ ] Testar no celular de verdade: arrastar a barra do visor, responder o raio-x e abrir o WhatsApp pelo botão do resultado.
+- [ ] Conferir nos dois temas (claro e escuro) e com "reduzir movimento" ligado no sistema.
+- [ ] Publicar e atualizar `<lastmod>` do `sitemap.xml` se a data mudar.
+
 ## Alta prioridade: colocar o site no ar com o domínio
 
 - [ ] **Trocar os servidores DNS no Registro.br.** Use os 4 servidores que o Netlify mostra em *Domains → limadigitalrj.com.br → Name servers*. Caminho no Registro.br: quadro **DNS → Alterar servidores DNS**. Não use a opção "Provedor de serviços".

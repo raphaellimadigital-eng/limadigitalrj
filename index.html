@@ -29,7 +29,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600;700&display=swap">
 <!-- Fontes dos títulos das miniaturas dos exemplos: carrega só as letras usadas nesses dois títulos -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Unbounded:wght@800&text=Casa%20com%20piscina%20perto%20da%20praiaUm%20fim%20de%20semana%20para%20recome%C3%A7ar&display=swap">
-<link rel="stylesheet" href="css/style.css?v=20261026-6">
+<link rel="stylesheet" href="css/style.css?v=20261108-1">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -88,6 +88,7 @@
     </a>
     <nav id="menu" class="menu" aria-label="Principal">
       <a href="#servicos">Serviços</a>
+      <a href="#raio-x">Raio-x</a>
       <a href="#exemplos">Exemplos</a>
       <a href="#trabalhos">Trabalhos</a>
       <a href="#como-funciona">Como funciona</a>
@@ -115,6 +116,7 @@
         <a class="btn btn-laranja" href="https://wa.me/5521982232973?text=Ol%C3%A1%2C%20Lima%20Digital!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
         <a class="btn btn-contorno" href="#exemplos">Ver exemplos de sites</a>
       </div>
+      <p class="dica-voo" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4M6 10l6-6 6 6"/></svg><span><b>Pilote o drone:</b> arraste a barra laranja do visor.</span></p>
     </div>
     <figure class="visor">
       <picture>
@@ -134,7 +136,7 @@
   <div class="largura">
     <div class="cabeca">
       <h2 id="t-servicos">O que a Lima Digital faz</h2>
-      <p>Tudo o que um negócio precisa para ser encontrado, parecer profissional e receber contatos. Contrate um serviço ou junte vários.</p>
+      <p>Tudo o que um negócio precisa para ser encontrado, parecer profissional e receber contatos. Contrate um serviço ou junte vários. <a class="link" href="#raio-x">Não sabe por onde começar? Faça o raio-x.</a></p>
     </div>
 
     <div class="servicos">
@@ -173,6 +175,102 @@
         <p>Seu negócio no Google Maps e na busca, com fotos, horário, serviços e avaliações. Eu crio, verifico e deixo tudo completo na sua conta.</p>
         <a class="link serv-link" href="https://wa.me/5521982232973?text=Ol%C3%A1%21%20Quero%20colocar%20meu%20neg%C3%B3cio%20no%20Google%20%28Perfil%20da%20Empresa%29." target="_blank" rel="noopener">Pedir orçamento</a>
       </article>
+    </div>
+  </div>
+</section>
+
+<section class="secao secao-divisa" id="raio-x" aria-labelledby="t-raiox">
+  <div class="largura">
+    <div class="cabeca">
+      <h2 id="t-raiox">A que altura o seu negócio está na internet?</h2>
+      <p>Responda 6 perguntas rápidas. O altímetro mostra se as pessoas conseguem encontrar você e por onde vale começar.</p>
+    </div>
+    <div class="raiox-corpo">
+      <form class="raiox-perguntas" id="raiox-perguntas" aria-label="Perguntas do raio-x" novalidate>
+        <fieldset class="raiox-pergunta" id="raiox-p-google">
+          <legend><span class="raiox-n">1/6</span><span>Quando alguém procura seu negócio no Google, ele aparece no Maps com foto e horário?</span></legend>
+          <div class="raiox-opcoes">
+            <label><input type="radio" name="google" id="raiox-google-sim" value="2"><span>Sim</span></label>
+            <label><input type="radio" name="google" id="raiox-google-mais-ou-menos" value="1"><span>Mais ou menos</span></label>
+            <label><input type="radio" name="google" id="raiox-google-nao" value="0"><span>Não</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="raiox-pergunta" id="raiox-p-site">
+          <legend><span class="raiox-n">2/6</span><span>Seu negócio tem um site próprio, com endereço .com.br?</span></legend>
+          <div class="raiox-opcoes">
+            <label><input type="radio" name="site" id="raiox-site-sim" value="2"><span>Sim</span></label>
+            <label><input type="radio" name="site" id="raiox-site-mais-ou-menos" value="1"><span>Mais ou menos</span></label>
+            <label><input type="radio" name="site" id="raiox-site-nao" value="0"><span>Não</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="raiox-pergunta" id="raiox-p-insta">
+          <legend><span class="raiox-n">3/6</span><span>Seu Instagram recebe post novo toda semana?</span></legend>
+          <div class="raiox-opcoes">
+            <label><input type="radio" name="insta" id="raiox-insta-sim" value="2"><span>Sim</span></label>
+            <label><input type="radio" name="insta" id="raiox-insta-mais-ou-menos" value="1"><span>Mais ou menos</span></label>
+            <label><input type="radio" name="insta" id="raiox-insta-nao" value="0"><span>Não</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="raiox-pergunta" id="raiox-p-foto">
+          <legend><span class="raiox-n">4/6</span><span>As fotos que você usa foram feitas por um fotógrafo?</span></legend>
+          <div class="raiox-opcoes">
+            <label><input type="radio" name="foto" id="raiox-foto-sim" value="2"><span>Sim</span></label>
+            <label><input type="radio" name="foto" id="raiox-foto-mais-ou-menos" value="1"><span>Mais ou menos</span></label>
+            <label><input type="radio" name="foto" id="raiox-foto-nao" value="0"><span>Não</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="raiox-pergunta" id="raiox-p-ads">
+          <legend><span class="raiox-n">5/6</span><span>Você já anunciou no Instagram ou no Facebook acompanhando o resultado?</span></legend>
+          <div class="raiox-opcoes">
+            <label><input type="radio" name="ads" id="raiox-ads-sim" value="2"><span>Sim</span></label>
+            <label><input type="radio" name="ads" id="raiox-ads-mais-ou-menos" value="1"><span>Mais ou menos</span></label>
+            <label><input type="radio" name="ads" id="raiox-ads-nao" value="0"><span>Não</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="raiox-pergunta" id="raiox-p-drone">
+          <legend><span class="raiox-n">6/6</span><span>Você tem imagens que mostram o seu espaço inteiro, visto de cima?</span></legend>
+          <div class="raiox-opcoes">
+            <label><input type="radio" name="drone" id="raiox-drone-sim" value="2"><span>Sim</span></label>
+            <label><input type="radio" name="drone" id="raiox-drone-mais-ou-menos" value="1"><span>Mais ou menos</span></label>
+            <label><input type="radio" name="drone" id="raiox-drone-nao" value="0"><span>Não</span></label>
+          </div>
+        </fieldset>
+      </form>
+
+      <aside class="raiox-painel" id="raiox-painel" aria-labelledby="raiox-painel-titulo">
+        <h3 class="raiox-rotulo" id="raiox-painel-titulo">Altímetro do seu negócio</h3>
+        <div class="raiox-medidor">
+          <div class="raiox-coluna" aria-hidden="true">
+            <div class="raiox-nivel" id="raiox-nivel"></div>
+            <div class="raiox-regua" style="bottom:100%"><span>120</span></div>
+            <div class="raiox-regua" style="bottom:75%"><span>90</span></div>
+            <div class="raiox-regua" style="bottom:50%"><span>60</span></div>
+            <div class="raiox-regua" style="bottom:25%"><span>30</span></div>
+          </div>
+          <div class="raiox-leitura" aria-live="polite">
+            <div>
+              <p class="raiox-progresso" id="raiox-progresso">0 de 6 respondidas</p>
+              <p class="raiox-metros" id="raiox-metros">0<small>m</small></p>
+            </div>
+            <div>
+              <p class="raiox-estagio" id="raiox-estagio">Pronto para decolar</p>
+              <p class="raiox-descricao" id="raiox-descricao">Marque uma resposta em cada pergunta. O resultado muda na hora.</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <p class="raiox-rotulo">Por onde começar</p>
+          <ul class="raiox-sugestoes" id="raiox-sugestoes"><li class="vazio">As sugestões aparecem aqui conforme você responde.</li></ul>
+        </div>
+        <div class="raiox-enviar">
+          <div class="campo"><label for="raiox-negocio">Nome do seu negócio (opcional)</label><input id="raiox-negocio" type="text" autocomplete="organization" placeholder="Ex.: Padaria do Bairro"></div>
+          <div class="raiox-acoes">
+            <a class="btn btn-laranja" id="raiox-zap" href="https://wa.me/5521982232973?text=Ol%C3%A1%2C%20Lima%20Digital!%20Quero%20saber%20por%20onde%20come%C3%A7ar%20com%20o%20meu%20neg%C3%B3cio%20na%20internet." target="_blank" rel="noopener">Receber ajuda no WhatsApp</a>
+            <button class="btn btn-contorno" id="raiox-copiar" type="button">Copiar mensagem</button>
+          </div>
+          <p class="raiox-msg" id="raiox-msg">Olá, Lima Digital! Quero saber por onde começar com o meu negócio na internet.</p>
+        </div>
+      </aside>
     </div>
   </div>
 </section>
@@ -396,6 +494,7 @@
     <nav class="rodape-col" aria-label="Rodapé">
       <h2>Navegação</h2>
       <a href="#servicos">Serviços</a>
+      <a href="#raio-x">Raio-x do negócio</a>
       <a href="#exemplos">Exemplos de sites</a>
       <a href="#clientes">Clientes</a>
       <a href="#trabalhos">Trabalhos com drone</a>
@@ -420,6 +519,8 @@
 <a class="whats-flutuante" href="https://wa.me/5521982232973?text=Ol%C3%A1%2C%20Lima%20Digital!" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
   <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>
 </a>
+
+<div class="raiox-mini" id="raiox-mini" aria-hidden="true" inert><span id="raiox-mini-texto">0 m · 0/6</span><span class="raiox-mini-barra"><i id="raiox-mini-barra"></i></span><a href="#raiox-painel">Ver resultado</a></div>
 
 <script>
   var btn = document.querySelector('.menu-btn');
@@ -479,6 +580,7 @@
   });
 </script>
 <script defer src="js/medicao.js"></script>
+<script defer src="js/visor-raiox.js"></script>
 
 <!-- Estatísticas externas de visitas (Cloudflare Web Analytics, sem cookies).
      Os eventos locais de js/medicao.js não são enviados ao Cloudflare por este trecho.

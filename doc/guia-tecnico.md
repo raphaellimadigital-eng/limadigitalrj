@@ -8,6 +8,8 @@ limadigitalrj/
 ├── obrigado.html         depois de enviar o formulário
 ├── 404.html              página de erro (endereço não encontrado)
 ├── css/style.css         estilos da página principal, obrigado e 404
+├── js/medicao.js         eventos locais (cliques no WhatsApp, modelos abertos, raio-x)
+├── js/visor-raiox.js     visor pilotável do topo e raio-x do negócio
 ├── img/                  fotos e logos do site
 ├── exemplos/             landing pages de demonstração (cada uma tem o próprio estilo)
 │   └── img/
@@ -50,6 +52,16 @@ Busque `5521982232973` em `index.html`, `obrigado.html` e `404.html` e troque em
 1. Exporte a foto em .jpg (lado maior com ~1500 px) para `img/`.
 2. Gere versões WebP de 700, 1000 e 1400–1500 px de largura. Pode usar squoosh.app, que é grátis e roda no navegador.
 3. No `index.html`, copie um bloco `<figure class="foto">` da galeria e troque os nomes dos arquivos e o texto `alt` (descrição da foto).
+
+### Visor pilotável (topo da página)
+O `js/visor-raiox.js` monta sozinho o HUD de drone e a barra de altitude dentro do `<figure class="visor">`. Sem JavaScript o visor fica como antes.
+- Para trocar a foto, troque os arquivos `img/hero-drone*` como sempre. Se o ponto principal da foto mudar de lugar, ajuste `transform-origin` em `.visor-cena` no `style.css` (hoje `58% 46%`, onde está a igreja).
+- Coordenadas e textos do HUD (Saquarema, 4K, ISO) ficam no começo da função `montarVisor`.
+
+### Raio-x do negócio
+As 6 perguntas estão no `index.html`, na seção `id="raio-x"`. Os textos de cada sugestão estão na lista `PERGUNTAS` do `js/visor-raiox.js`.
+- Para trocar uma pergunta, mude o texto no HTML e o `servico`/`porque` com o mesmo `id` no JS.
+- O botão "Receber ajuda no WhatsApp" já vem com uma mensagem geral no HTML; o script troca pela mensagem com o resultado.
 
 ### Ativar o CNPJ e as estatísticas
 Veja `pendencias.md`. As duas linhas já estão prontas no `index.html`, só que desativadas.

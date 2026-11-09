@@ -331,3 +331,130 @@ p { margin: 0; }
 :root[data-tema="claro"] .galeria-cta { background: #FBE7D9; border: 1px solid #E7C5AD; color: var(--cor-texto); }
 :root[data-tema="claro"] .galeria-cta:hover { background: #F8DAC5; }
 :root[data-tema="claro"] .cliente:hover, :root[data-tema="claro"] .serv:not(.serv-destaque):not(.serv-breve):hover { box-shadow: 0 10px 28px rgba(20, 20, 22, 0.08); }
+
+/* ==========================================================================
+   Visor pilotável (modo drone) — só entra quando js/visor-raiox.js roda.
+   Sem JavaScript o visor fica igual ao de antes.
+   ========================================================================== */
+.dica-voo { margin-top: 24px; display: flex; align-items: center; gap: 10px; font-size: 16px; color: var(--texto-2); }
+.dica-voo b { color: var(--cor-texto); }
+.dica-voo svg { flex: none; color: var(--laranja); }
+
+.visor-ativo { isolation: isolate; user-select: none; -webkit-user-select: none; }
+.visor-cena { position: absolute; inset: 0; transform-origin: 58% 46%; will-change: transform; }
+.visor-cena picture, .visor-cena img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.visor-sombra { position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(to bottom, rgba(0,0,0,.42), transparent 26%, transparent 60%, rgba(0,0,0,.6)); }
+
+/* O HUD fica sobre a foto, então usa texto claro nos dois temas */
+.hud { position: absolute; inset: 0; z-index: 2; pointer-events: none; color: #F3F1EC; font-family: var(--titulo); font-weight: 700; font-size: 13px; line-height: 1.15; letter-spacing: .06em; text-transform: uppercase; text-shadow: 0 1px 3px rgba(0,0,0,.75); }
+.hud-topo { position: absolute; top: 30px; left: 30px; right: 30px; display: flex; justify-content: space-between; align-items: center; }
+.hud-rec { display: flex; align-items: center; gap: 6px; }
+.hud-rec i { width: 8px; height: 8px; border-radius: 50%; background: #FF3B30; animation: hud-piscar 1.2s steps(2, start) infinite; }
+@keyframes hud-piscar { to { visibility: hidden; } }
+.hud-bateria { display: flex; align-items: center; gap: 8px; }
+.hud-sinal { display: flex; align-items: flex-end; gap: 2px; height: 11px; }
+.hud-sinal span { width: 3px; background: #F3F1EC; border-radius: 1px; }
+.hud-sinal span:nth-child(1) { height: 3px; } .hud-sinal span:nth-child(2) { height: 5px; } .hud-sinal span:nth-child(3) { height: 8px; } .hud-sinal span:nth-child(4) { height: 11px; }
+.hud-bussola { position: absolute; top: 56px; left: 50%; transform: translateX(-50%); width: min(52%, 240px); height: 22px; overflow: hidden; -webkit-mask-image: linear-gradient(to right, transparent, #000 25%, #000 75%, transparent); mask-image: linear-gradient(to right, transparent, #000 25%, #000 75%, transparent); }
+.hud-fita { position: absolute; top: 0; bottom: 0; left: 0; will-change: transform; }
+.hud-fita span { position: absolute; top: 0; width: 0; }
+.hud-fita b { position: absolute; left: 50%; transform: translateX(-50%); top: 0; }
+.hud-fita i { position: absolute; left: 0; bottom: 1px; width: 1px; height: 5px; background: rgba(243,241,236,.7); }
+.hud-fita .maior i { height: 8px; background: #F3F1EC; }
+.hud-fita .cardeal b { color: var(--laranja-claro); }
+.hud-seta { position: absolute; top: 80px; left: 50%; transform: translateX(-50%); border-left: 5px solid transparent; border-right: 5px solid transparent; border-top: 6px solid var(--laranja); }
+.hud-base { position: absolute; left: 30px; right: 76px; bottom: 66px; display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; }
+.hud-tele { display: grid; gap: 5px; }
+.hud-alt { font-size: 30px; line-height: 1; letter-spacing: 0; font-variant-numeric: tabular-nums; }
+.hud-alt small { font-size: 15px; margin-left: 2px; opacity: .8; }
+.hud-k { opacity: .7; }
+.hud-ficha { display: grid; gap: 5px; text-align: right; }
+
+.altitude { position: absolute; right: 22px; top: 96px; bottom: 70px; width: 40px; z-index: 3; touch-action: none; cursor: ns-resize; border-radius: 20px; }
+.altitude-trilho { position: absolute; left: 50%; top: 8px; bottom: 8px; width: 4px; transform: translateX(-50%); background: rgba(243,241,236,.28); border-radius: 2px; }
+.altitude-preenche { position: absolute; left: 0; right: 0; bottom: 0; background: var(--laranja); border-radius: 2px; }
+.altitude-marca { position: absolute; right: 28px; transform: translateY(50%); font-family: var(--titulo); font-weight: 700; font-size: 11px; line-height: 1; color: rgba(243,241,236,.9); text-shadow: 0 1px 3px rgba(0,0,0,.8); pointer-events: none; }
+.altitude-botao { position: absolute; left: 50%; width: 30px; height: 30px; transform: translate(-50%, 50%); border-radius: 50%; background: var(--laranja); border: 3px solid #000; box-shadow: 0 0 0 1px var(--laranja), 0 4px 14px rgba(0,0,0,.55); }
+.altitude-botao::before, .altitude-botao::after { content: ""; position: absolute; left: 50%; transform: translateX(-50%); border-left: 4px solid transparent; border-right: 4px solid transparent; }
+.altitude-botao::before { top: 4px; border-bottom: 5px solid #000; }
+.altitude-botao::after { bottom: 4px; border-top: 5px solid #000; }
+.altitude:focus-visible { outline: 3px solid var(--laranja); outline-offset: 2px; }
+.visor-aviso { position: absolute; right: 72px; top: 50%; transform: translateY(-50%); z-index: 3; pointer-events: none; background: rgba(15,15,16,.85); border: 1px solid #4A4A4F; color: #F3F1EC; font-size: 15px; font-weight: 600; padding: 8px 12px; border-radius: var(--raio); white-space: nowrap; transition: opacity .4s; }
+.visor-aviso.some { opacity: 0; }
+
+@media (max-width: 960px) { .visor-ativo { aspect-ratio: 1 / 1; } }
+@media (max-width: 600px) {
+  .hud-topo { top: 28px; left: 28px; right: 28px; }
+  .hud-base { left: 28px; bottom: 62px; }
+  .hud-ficha, .hud-vs { display: none; }
+  .hud-alt { font-size: 26px; }
+}
+@media (prefers-reduced-motion: reduce) { .hud-rec i { animation: none; } .visor-aviso { transition: none; } }
+
+/* ==========================================================================
+   Raio-x do negócio
+   ========================================================================== */
+.raiox-corpo { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 32px; align-items: start; }
+.raiox-perguntas { display: grid; gap: 12px; margin: 0; }
+.raiox-pergunta { margin: 0; min-width: 0; border: 1px solid var(--linha); border-radius: var(--raio); background: var(--cor-superficie); padding: 20px; display: grid; gap: 14px; transition: border-color var(--transicao); }
+.raiox-pergunta.respondida { border-color: var(--laranja); }
+.raiox-pergunta legend { float: left; width: 100%; padding: 0; display: flex; gap: 14px; align-items: baseline; font-size: 18px; font-weight: 600; line-height: 1.35; }
+.raiox-n { flex: none; min-width: 2.4em; font-family: var(--titulo); font-weight: 700; font-size: 15px; letter-spacing: .06em; color: var(--cinza); font-variant-numeric: tabular-nums; }
+.raiox-opcoes { clear: both; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.raiox-opcoes label { position: relative; display: block; }
+.raiox-opcoes input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.raiox-opcoes span { display: flex; align-items: center; justify-content: center; text-align: center; min-height: 46px; padding: 6px 8px; border: 2px solid var(--borda-forte); border-radius: var(--raio); font-weight: 700; font-size: 16px; color: var(--texto-2); transition: border-color var(--transicao), background var(--transicao), color var(--transicao); }
+.raiox-opcoes input:hover + span { border-color: var(--cor-texto); color: var(--cor-texto); }
+.raiox-opcoes input:checked + span { border-color: var(--cor-texto); color: var(--cor-texto); background: var(--cor-fundo); }
+.raiox-opcoes input[value="2"]:checked + span { background: var(--laranja); border-color: var(--laranja); color: var(--tinta); }
+.raiox-opcoes input:focus-visible + span { outline: 3px solid var(--cor-foco); outline-offset: 2px; }
+
+.raiox-painel { border: 1px solid var(--laranja); border-radius: var(--raio); background: var(--cor-superficie); padding: 28px 24px; display: grid; gap: 24px; min-width: 0; position: sticky; top: 96px; }
+.raiox-rotulo { font-family: var(--titulo); font-weight: 700; font-size: 15px; line-height: 1; letter-spacing: .12em; text-transform: uppercase; color: var(--cinza); }
+.raiox-medidor { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 20px; align-items: stretch; }
+.raiox-coluna { position: relative; width: 56px; height: 210px; border-radius: var(--raio); background: var(--cor-fundo); border: 1px solid var(--linha); overflow: hidden; }
+.raiox-nivel { position: absolute; left: 0; right: 0; bottom: 0; height: 0; background: linear-gradient(to top, var(--laranja), var(--laranja-claro)); transition: height .7s cubic-bezier(.2,.8,.2,1); }
+.raiox-regua { position: absolute; left: 0; right: 0; border-top: 1px dashed var(--borda-forte); }
+.raiox-regua span { position: absolute; left: 5px; top: 3px; font-family: var(--titulo); font-weight: 700; font-size: 11px; line-height: 1; color: var(--cinza); }
+.raiox-leitura { display: flex; flex-direction: column; justify-content: space-between; gap: 12px; min-width: 0; }
+.raiox-progresso { font-family: var(--titulo); font-weight: 700; font-size: 15px; letter-spacing: .06em; text-transform: uppercase; color: var(--cinza); font-variant-numeric: tabular-nums; }
+.raiox-metros { font-family: var(--titulo); font-weight: 800; font-size: clamp(56px, 9vw, 76px); line-height: .9; font-variant-numeric: tabular-nums; margin-top: 6px; }
+.raiox-metros small { font-size: 26px; color: var(--cinza); margin-left: 4px; font-weight: 700; }
+.raiox-estagio { font-family: var(--titulo); font-weight: 800; font-size: 28px; line-height: 1.05; }
+.raiox-descricao { color: var(--texto-2); font-size: 16px; margin-top: 6px; }
+.raiox-sugestoes { list-style: none; margin: 12px 0 0; padding: 0; display: grid; }
+.raiox-sugestoes li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 12px; padding: 12px 0; border-top: 1px solid var(--linha); font-size: 16px; line-height: 1.45; }
+.raiox-sugestoes li:first-child { border-top: 0; padding-top: 0; }
+.raiox-sugestoes li.vazio { display: block; color: var(--cinza); }
+.raiox-num { width: 26px; height: 26px; border-radius: var(--raio-p); background: var(--laranja); color: var(--tinta); display: grid; place-items: center; font-family: var(--titulo); font-weight: 800; font-size: 15px; }
+.raiox-sugestoes b { display: block; }
+.raiox-sugestoes .t { color: var(--texto-2); }
+.raiox-enviar { display: grid; gap: 12px; }
+.raiox-enviar .campo input { width: 100%; }
+.raiox-acoes { display: flex; flex-wrap: wrap; gap: 10px; }
+.raiox-acoes .btn-laranja { flex: 1 1 240px; }
+.raiox-msg { font-size: 15px; color: var(--texto-2); background: var(--cor-fundo); border: 1px dashed var(--borda-traco); border-radius: var(--raio); padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; }
+
+/* Barrinha do resultado no celular, enquanto a pessoa responde */
+.raiox-mini { position: fixed; left: 0; right: 0; bottom: 0; z-index: 61; background: var(--cor-superficie); border-top: 2px solid var(--laranja); padding: 12px 20px calc(12px + env(safe-area-inset-bottom, 0px)); display: flex; align-items: center; gap: 12px; font-family: var(--titulo); font-weight: 700; font-size: 16px; letter-spacing: .04em; transform: translateY(110%); transition: transform .3s; }
+.raiox-mini.on { transform: none; }
+.raiox-mini-barra { flex: 1; height: 6px; border-radius: 3px; background: var(--cor-fundo); border: 1px solid var(--linha); overflow: hidden; }
+.raiox-mini-barra i { display: block; height: 100%; width: 0; background: var(--laranja); transition: width .5s; }
+.raiox-mini a { color: var(--cor-link); text-decoration: none; }
+.whats-flutuante { transition: transform .3s; }
+.whats-flutuante.recolhido { transform: translateY(160%); }
+
+@media (max-width: 960px) {
+  .raiox-corpo { grid-template-columns: minmax(0, 1fr); }
+  .raiox-painel { position: static; }
+}
+@media (min-width: 961px) { .raiox-mini { display: none; } }
+@media (max-width: 600px) {
+  .raiox-pergunta { padding: 16px; }
+  .raiox-pergunta legend { font-size: 17px; }
+  .raiox-opcoes span { font-size: 15px; padding: 6px 4px; }
+  .raiox-painel { padding: 24px 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .raiox-nivel, .raiox-mini, .raiox-mini-barra i, .whats-flutuante { transition: none; }
+}
