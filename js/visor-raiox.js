@@ -271,6 +271,72 @@
 
   form.addEventListener('change', atualizar);
   form.addEventListener('submit', function (e) { e.preventDefault(); });
+
+  // No celular, uma pergunta por vez (deixa a página bem mais curta).
+  // Sem JS ou no computador, todas as perguntas continuam visíveis.
+  (function () {
+    var blocos = [].slice.call(form.querySelectorAll('.raiox-pergunta'));
+    if (!blocos.length || !window.matchMedia) return;
+    var mq = window.matchMedia('(max-width: 760px)');
+    var atual = 0, timer = 0;
+
+    var nav = document.createElement('div');
+    nav.className = 'raiox-passos';
+    nav.innerHTML = '<button type="button" class="raiox-passo-btn" data-dir="-1">← Anterior</button>' +
+      '<span class="raiox-passo-cont" aria-live="polite"></span>' +
+      '<button type="button" class="raiox-passo-btn" data-dir="1">Próxima →</button>';
+    var ant = nav.children[0], cont = nav.children[1], prox = nav.children[2];
+    var painel = $('raiox-painel');
+
+    function mostrar(i, focar) {
+      atual = Math.max(0, Math.min(blocos.length - 1, i));
+      blocos.forEach(function (b, n) { b.classList.toggle('atual', n === atual); });
+      cont.textContent = 'Pergunta ' + (atual + 1) + ' de ' + blocos.length;
+      ant.disabled = atual === 0;
+      var ultima = atual === blocos.length - 1;
+      prox.textContent = ultima ? 'Ver resultado ↓' : 'Próxima →';
+      if (focar) {
+        var alvo = blocos[atual].querySelector('input:checked') || blocos[atual].querySelector('input');
+        if (alvo) alvo.focus({ preventScroll: true });
+      }
+    }
+
+    function ligar() {
+      if (mq.matches) {
+        form.classList.add('passo-a-passo');
+        if (!nav.parentNode) form.appendChild(nav);
+        mostrar(atual, false);
+      } else {
+        form.classList.remove('passo-a-passo');
+        blocos.forEach(function (b) { b.classList.remove('atual'); });
+        if (nav.parentNode) nav.parentNode.removeChild(nav);
+      }
+    }
+
+    nav.addEventListener('click', function (e) {
+      var b = e.target.closest('button');
+      if (!b) return;
+      clearTimeout(timer);
+      var dir = +b.getAttribute('data-dir');
+      if (dir > 0 && atual === blocos.length - 1) {
+        if (painel) painel.scrollIntoView({ behavior: reduzir ? 'auto' : 'smooth', block: 'start' });
+        return;
+      }
+      mostrar(atual + dir, true);
+    });
+
+    // Avança sozinho só no toque/clique (não nas setas do teclado)
+    form.addEventListener('click', function (e) {
+      if (!form.classList.contains('passo-a-passo')) return;
+      if (!e.target.matches('input[type="radio"]') || e.detail === 0) return;
+      if (atual >= blocos.length - 1) return;
+      clearTimeout(timer);
+      timer = setTimeout(function () { mostrar(atual + 1, true); }, reduzir ? 0 : 350);
+    });
+
+    if (mq.addEventListener) mq.addEventListener('change', ligar); else if (mq.addListener) mq.addListener(ligar);
+    ligar();
+  })();
   negocio.addEventListener('input', atualizar);
 
   copiar.addEventListener('click', function () {
