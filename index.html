@@ -18,16 +18,12 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta name="theme-color" content="#000000">
-<script>
-  /* Aplica o tema escolhido antes de desenhar a página (evita piscar) */
-  try { if (localStorage.getItem('ld-tema') === 'claro') document.documentElement.setAttribute('data-tema', 'claro'); } catch (e) {}
-</script>
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="css/style.css?v=20261203-8">
+<link rel="stylesheet" href="css/style.css?v=20261206-2">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -50,6 +46,34 @@
       "name": "Rio de Janeiro"
     },
     {
+      "@type": "City",
+      "name": "Belford Roxo"
+    },
+    {
+      "@type": "City",
+      "name": "Duque de Caxias"
+    },
+    {
+      "@type": "City",
+      "name": "Nova Iguaçu"
+    },
+    {
+      "@type": "City",
+      "name": "São João de Meriti"
+    },
+    {
+      "@type": "City",
+      "name": "Nilópolis"
+    },
+    {
+      "@type": "City",
+      "name": "Mesquita"
+    },
+    {
+      "@type": "City",
+      "name": "Queimados"
+    },
+    {
       "@type": "AdministrativeArea",
       "name": "Baixada Fluminense"
     }
@@ -67,7 +91,91 @@
     "Perfil da Empresa no Google",
     "Fotografia",
     "Fotografia com drone"
-  ]
+  ],
+  "@id": "https://limadigitalrj.com.br/#empresa",
+  "founder": {
+    "@type": "Person",
+    "name": "Raphael Lima de Souza"
+  },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Serviços",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Criação de sites e landing pages",
+          "url": "https://limadigitalrj.com.br/servicos/criacao-de-sites/"
+        },
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": 400,
+          "priceCurrency": "BRL"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Fotografia",
+          "url": "https://limadigitalrj.com.br/servicos/fotografia/"
+        },
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": 300,
+          "priceCurrency": "BRL"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Fotos e vídeos com drone",
+          "url": "https://limadigitalrj.com.br/servicos/drone/"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Gestão de Instagram",
+          "url": "https://limadigitalrj.com.br/servicos/gestao-de-instagram/"
+        },
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": 500,
+          "priceCurrency": "BRL"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Tráfego pago",
+          "url": "https://limadigitalrj.com.br/servicos/trafego-pago/"
+        },
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": 600,
+          "priceCurrency": "BRL"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Perfil da Empresa no Google",
+          "url": "https://limadigitalrj.com.br/servicos/perfil-da-empresa-no-google/"
+        },
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": 150,
+          "priceCurrency": "BRL"
+        }
+      }
+    ]
+  }
 }
 </script>
 </head>
@@ -95,10 +203,6 @@
       <a href="#contato">Contato</a>
       <a class="btn btn-laranja btn-p" href="https://wa.me/5521982232973?text=Ol%C3%A1%2C%20Lima%20Digital!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento</a>
     </nav>
-    <button class="tema-btn" type="button" aria-label="Ativar tema claro">
-      <svg class="sol" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
-      <svg class="lua" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
-    </button>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
     </button>
@@ -187,23 +291,23 @@
       <article class="objetivo">
         <div class="obj-cab"><span class="obj-n" aria-hidden="true">01</span><div><h3>Ser encontrado</h3><p>Para quem procura no Google achar você, com endereço, horário e WhatsApp.</p></div></div>
         <ul class="obj-lista">
-          <li class="obj-item"><h4>Perfil da Empresa no Google</h4><p>Seu negócio no Google Maps e na busca, com fotos, horário e avaliações.</p><p class="obj-preco"><span>a partir de</span> <b>R$&nbsp;150</b></p><a class="link" href="https://wa.me/5521982232973?text=Ol%C3%A1%21%20Quero%20colocar%20meu%20neg%C3%B3cio%20no%20Google%20%28Perfil%20da%20Empresa%29." target="_blank" rel="noopener">Pedir orçamento</a></li>
-          <li class="obj-item"><h4>Sites e landing pages</h4><p>Site ou página de venda feita para o celular, com WhatsApp e .com.br no seu nome. Manutenção opcional a partir de R$&nbsp;80/mês.</p><p class="obj-preco"><span>a partir de</span> <b>R$&nbsp;400</b></p><a class="link" href="https://wa.me/5521982232973?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20site." target="_blank" rel="noopener">Pedir orçamento</a></li>
+          <li class="obj-item"><h4><a class="obj-nome" href="servicos/perfil-da-empresa-no-google/">Perfil da Empresa no Google</a></h4><p>Seu negócio no Google Maps e na busca, com fotos, horário e avaliações.</p><a class="obj-mais" href="servicos/perfil-da-empresa-no-google/">Ver detalhes do serviço</a><div class="obj-acao"><p class="obj-preco"><span>a partir de</span> <b>R$&nbsp;150</b></p><a class="link" href="https://wa.me/5521982232973?text=Ol%C3%A1%21%20Quero%20colocar%20meu%20neg%C3%B3cio%20no%20Google%20%28Perfil%20da%20Empresa%29." target="_blank" rel="noopener">Pedir orçamento</a></div></li>
+          <li class="obj-item"><h4><a class="obj-nome" href="servicos/criacao-de-sites/">Sites e landing pages</a></h4><p>Site ou página de venda feita para o celular, com WhatsApp e .com.br no seu nome. Manutenção opcional a partir de R$&nbsp;80/mês.</p><a class="obj-mais" href="servicos/criacao-de-sites/">Ver detalhes do serviço</a><div class="obj-acao"><p class="obj-preco"><span>a partir de</span> <b>R$&nbsp;400</b></p><a class="link" href="https://wa.me/5521982232973?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20site." target="_blank" rel="noopener">Pedir orçamento</a></div></li>
         </ul>
       </article>
       <article class="objetivo">
         <div class="obj-cab"><span class="obj-n" aria-hidden="true">02</span><div><h3>Parecer profissional</h3><p>Imagens que mostram o seu negócio do jeito que ele merece ser visto.</p></div></div>
         <ul class="obj-lista">
-          <li class="obj-item"><h4>Fotografia</h4><p>Empresas, imóveis, ensaios e eventos, com entrega em até 48 h. Eventos a partir de R$&nbsp;400.</p><p class="obj-preco"><span>a partir de</span> <b>R$&nbsp;300</b></p><a class="link" href="https://wa.me/5521982232973?text=Ol%C3%A1%21%20Quero%20um%20or%C3%A7amento%20de%20fotografia." target="_blank" rel="noopener">Pedir orçamento</a></li>
-          <li class="obj-item"><h4>Drone</h4><p>Fotos e vídeos aéreos de imóveis, sítios, obras e eventos.</p><a class="link" href="https://wa.me/5521982232973?text=Ol%C3%A1%21%20Quero%20um%20or%C3%A7amento%20de%20drone." target="_blank" rel="noopener">Pedir orçamento</a></li>
-          <li class="obj-item"><h4>Criativos para anúncio</h4><p>Fotos e vídeos no formato certo para anunciar.</p><p class="obj-preco"><span>a partir de</span> <b>R$&nbsp;100</b></p><a class="link" href="https://wa.me/5521982232973?text=Ol%C3%A1%21%20Quero%20um%20or%C3%A7amento%20de%20criativos%20para%20an%C3%BAncio." target="_blank" rel="noopener">Pedir orçamento</a></li>
+          <li class="obj-item"><h4><a class="obj-nome" href="servicos/fotografia/">Fotografia</a></h4><p>Empresas, imóveis, ensaios e eventos, com entrega em até 48 h. Eventos a partir de R$&nbsp;400.</p><a class="obj-mais" href="servicos/fotografia/">Ver detalhes do serviço</a><div class="obj-acao"><p class="obj-preco"><span>a partir de</span> <b>R$&nbsp;300</b></p><a class="link" href="https://wa.me/5521982232973?text=Ol%C3%A1%21%20Quero%20um%20or%C3%A7amento%20de%20fotografia." target="_blank" rel="noopener">Pedir orçamento</a></div></li>
+          <li class="obj-item"><h4><a class="obj-nome" href="servicos/drone/">Drone</a></h4><p>Fotos e vídeos aéreos de imóveis, sítios, obras e eventos.</p><a class="obj-mais" href="servicos/drone/">Ver detalhes do serviço</a><div class="obj-acao"><a class="link" href="https://wa.me/5521982232973?text=Ol%C3%A1%21%20Quero%20um%20or%C3%A7amento%20de%20drone." target="_blank" rel="noopener">Pedir orçamento</a></div></li>
+          <li class="obj-item"><h4>Criativos para anúncio</h4><p>Fotos e vídeos no formato certo para anunciar.</p><div class="obj-acao"><p class="obj-preco"><span>a partir de</span> <b>R$&nbsp;100</b></p><a class="link" href="https://wa.me/5521982232973?text=Ol%C3%A1%21%20Quero%20um%20or%C3%A7amento%20de%20criativos%20para%20an%C3%BAncio." target="_blank" rel="noopener">Pedir orçamento</a></div></li>
         </ul>
       </article>
       <article class="objetivo">
         <div class="obj-cab"><span class="obj-n" aria-hidden="true">03</span><div><h3>Atrair clientes</h3><p>Gente nova chegando no seu WhatsApp todo mês.</p></div></div>
         <ul class="obj-lista">
-          <li class="obj-item"><h4>Gestão de Instagram</h4><p>Planejamento, posts e relatório todo mês, no padrão da sua marca.</p><p class="obj-preco"><span>a partir de</span> <b>R$&nbsp;500</b><i>/mês</i></p><a class="link" href="https://wa.me/5521982232973?text=Ol%C3%A1%21%20Quero%20um%20or%C3%A7amento%20de%20gest%C3%A3o%20de%20Instagram." target="_blank" rel="noopener">Pedir orçamento</a></li>
-          <li class="obj-item"><h4>Tráfego pago</h4><p>Anúncios no Instagram e no Facebook levando clientes ao seu WhatsApp. A verba dos anúncios é à parte.</p><p class="obj-preco"><span>a partir de</span> <b>R$&nbsp;600</b><i>/mês</i></p><a class="link" href="https://wa.me/5521982232973?text=Ol%C3%A1%21%20Quero%20um%20or%C3%A7amento%20de%20tr%C3%A1fego%20pago." target="_blank" rel="noopener">Pedir orçamento</a></li>
+          <li class="obj-item"><h4><a class="obj-nome" href="servicos/gestao-de-instagram/">Gestão de Instagram</a></h4><p>Planejamento, posts e relatório todo mês, no padrão da sua marca.</p><a class="obj-mais" href="servicos/gestao-de-instagram/">Ver detalhes do serviço</a><div class="obj-acao"><p class="obj-preco"><span>a partir de</span> <b>R$&nbsp;500</b><i>/mês</i></p><a class="link" href="https://wa.me/5521982232973?text=Ol%C3%A1%21%20Quero%20um%20or%C3%A7amento%20de%20gest%C3%A3o%20de%20Instagram." target="_blank" rel="noopener">Pedir orçamento</a></div></li>
+          <li class="obj-item"><h4><a class="obj-nome" href="servicos/trafego-pago/">Tráfego pago</a></h4><p>Anúncios no Instagram e no Facebook levando clientes ao seu WhatsApp. A verba dos anúncios é à parte.</p><a class="obj-mais" href="servicos/trafego-pago/">Ver detalhes do serviço</a><div class="obj-acao"><p class="obj-preco"><span>a partir de</span> <b>R$&nbsp;600</b><i>/mês</i></p><a class="link" href="https://wa.me/5521982232973?text=Ol%C3%A1%21%20Quero%20um%20or%C3%A7amento%20de%20tr%C3%A1fego%20pago." target="_blank" rel="noopener">Pedir orçamento</a></div></li>
         </ul>
       </article>
     </div>
@@ -433,7 +537,7 @@
       </details>
       <details>
         <summary>Quais cidades você atende?</summary>
-        <p>Rio de Janeiro e Baixada Fluminense: Belford Roxo, Duque de Caxias, Nova Iguaçu, São João de Meriti, Nilópolis, Mesquita, Queimados e região.</p>
+        <p>Rio de Janeiro e <a class="link" href="atendimento/baixada-fluminense/">Baixada Fluminense</a>: <a class="link" href="atendimento/belford-roxo/">Belford Roxo</a>, Duque de Caxias, Nova Iguaçu, São João de Meriti, Nilópolis, Mesquita, Queimados e região.</p>
       </details>
       <details>
         <summary>O domínio do site fica no meu nome?</summary>
@@ -498,24 +602,31 @@
 </main>
 
 <footer class="rodape">
-  <div class="largura rodape-linha">
-    <a class="marca" href="#inicio" aria-label="Lima Digital, voltar ao início">
-      <img class="marca-ld" src="img/logo-ld-96.png" alt="" width="64" height="34">
-      <span class="marca-nome">Lima Digital</span>
-    </a>
-    <p class="rodape-desc">Sites, Instagram, tráfego pago, fotografia e drone no Rio de Janeiro e na Baixada Fluminense.</p>
-    <nav class="rodape-links" aria-label="Contato e informações">
-      <a href="https://wa.me/5521982232973?text=Ol%C3%A1%2C%20Lima%20Digital!" target="_blank" rel="noopener">WhatsApp</a>
-      <a href="https://www.instagram.com/ld_limadigital/" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://maps.google.com/?cid=13539286264367947364" target="_blank" rel="noopener">Google Maps</a>
-      <a href="mailto:raphaellima.digital@gmail.com">E-mail</a>
-      <a href="privacidade.html">Privacidade</a>
+  <div class="largura rodape-grade2">
+    <div class="rodape-marca">
+      <a class="marca" href="#inicio" aria-label="Lima Digital, página inicial">
+        <img class="marca-ld" src="img/logo-ld-96.png" alt="" width="64" height="34">
+        <span class="marca-nome">Lima Digital</span>
+      </a>
+      <p>Sites, Instagram, tráfego pago, fotografia e drone no Rio de Janeiro e na Baixada Fluminense.</p>
+      <a class="btn btn-laranja btn-p" href="https://wa.me/5521982232973?text=Ol%C3%A1%2C%20Lima%20Digital!" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+    </div>
+    <nav class="rodape-bloco" aria-label="Serviços">
+      <h2>Serviços</h2>
+      <ul><li><a href="servicos/criacao-de-sites/">Criação de sites</a></li><li><a href="servicos/fotografia/">Fotografia</a></li><li><a href="servicos/drone/">Drone</a></li><li><a href="servicos/gestao-de-instagram/">Gestão de Instagram</a></li><li><a href="servicos/trafego-pago/">Tráfego pago</a></li><li><a href="servicos/perfil-da-empresa-no-google/">Perfil no Google</a></li></ul>
+    </nav>
+    <nav class="rodape-bloco" aria-label="Atendimento">
+      <h2>Atendimento</h2>
+      <ul><li><a href="atendimento/baixada-fluminense/">Baixada Fluminense</a></li><li><a href="atendimento/belford-roxo/">Belford Roxo</a></li><li><span>Rio de Janeiro</span></li></ul>
+    </nav>
+    <nav class="rodape-bloco" aria-label="Contato">
+      <h2>Contato</h2>
+      <ul><li><a href="https://wa.me/5521982232973?text=Ol%C3%A1%2C%20Lima%20Digital!" target="_blank" rel="noopener">(21) 98223-2973</a></li><li><a href="https://www.instagram.com/ld_limadigital/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://maps.google.com/?cid=13539286264367947364" target="_blank" rel="noopener">Google Maps</a></li><li><a href="mailto:raphaellima.digital@gmail.com">E-mail</a></li></ul>
     </nav>
   </div>
-  <div class="largura rodape-base">
+  <div class="largura rodape-fim">
     <p>© 2026 Lima Digital · Rio de Janeiro, RJ</p>
-    <!-- Quando quiser mostrar o CNPJ do MEI, apague as marcas de comentário desta linha e coloque o número:
-    <p>CNPJ 00.000.000/0001-00</p> -->
+    <a href="privacidade.html">Privacidade</a>
   </div>
 </footer>
 
@@ -534,20 +645,6 @@
     btn.setAttribute('aria-label', aberto ? 'Fechar menu' : 'Abrir menu');
     if (aberto) menu.querySelector('a').focus();
     else btn.focus();
-  });
-  var temaBtn = document.querySelector('.tema-btn');
-  var corTopo = document.querySelector('meta[name="theme-color"]');
-  function aplicarTema(claro) {
-    if (claro) document.documentElement.setAttribute('data-tema', 'claro');
-    else document.documentElement.removeAttribute('data-tema');
-    temaBtn.setAttribute('aria-label', claro ? 'Ativar tema escuro' : 'Ativar tema claro');
-    corTopo.setAttribute('content', claro ? '#F6F4EF' : '#000000');
-  }
-  aplicarTema(document.documentElement.getAttribute('data-tema') === 'claro');
-  temaBtn.addEventListener('click', function () {
-    var claro = document.documentElement.getAttribute('data-tema') !== 'claro';
-    aplicarTema(claro);
-    try { localStorage.setItem('ld-tema', claro ? 'claro' : 'escuro'); } catch (e) {}
   });
 
   function fecharMenu(devolverFoco) {
@@ -584,13 +681,8 @@
 </script>
 <script defer src="js/medicao.js"></script>
 <script defer src="js/visor-raiox.js"></script>
-<script defer src="js/efeitos.js?v=20261203-6"></script>
+<script defer src="js/efeitos.js?v=20261205-1"></script>
 
-<!-- Estatísticas externas de visitas (Cloudflare Web Analytics, sem cookies).
-     Os eventos locais de js/medicao.js não são enviados ao Cloudflare por este trecho.
-     Para ligar: crie a conta em dash.cloudflare.com > Web Analytics > Add a site > limadigitalrj.com.br,
-     copie o token que aparecer e cole no lugar de SEU_TOKEN. Depois apague as marcas de comentário.
-<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "SEU_TOKEN"}'></script>
--->
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "7a70c648085c4dd8b63f6871953dc2ae"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
