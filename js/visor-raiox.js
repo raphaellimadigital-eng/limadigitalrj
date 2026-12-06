@@ -249,10 +249,11 @@
     var texto;
     if (respondidas) {
       var nome = negocio.value.trim();
-      texto = 'Olá, Lima Digital! Fiz o raio-x no site' + (nome ? ' para ' + nome : '') + ' e o resultado foi ' + m + ' m de altura (' + respondidas + ' de ' + PERGUNTAS.length + ' perguntas).';
+      texto = 'Olá, Raphael! Fiz o raio-x no site' + (nome ? ' para ' + nome : '') + ' e o resultado foi ' + m + ' m de altura (' + respondidas + ' de ' + PERGUNTAS.length + ' perguntas).';
       texto += faltam.length ? '\nQuero ajuda com: ' + faltam.map(function (f) { return f.q.servico; }).join(', ') + '.' : '\nQuero manter meu negócio bem visto. Podemos conversar?';
+      texto += ' [site-raiox]';
     } else {
-      texto = 'Olá, Lima Digital! Quero saber por onde começar com o meu negócio na internet.';
+      texto = 'Olá, Raphael! Quero saber por onde começar com o meu negócio na internet. [site-raiox]';
     }
     msg.textContent = texto;
     zap.href = WHATS + encodeURIComponent(texto);
